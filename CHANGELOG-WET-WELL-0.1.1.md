@@ -5,8 +5,8 @@ Status: proposed change on branch `fix/pump-degradation-recovery-ux`. Not merged
 ## Changes
 - Pump Degradation button is neutral when inactive.
 - Button becomes red only while the simulated PUMP scenario is active; its `aria-pressed` state follows the scenario.
-- On first injection, WW-04's current efficiency, health and outflow are captured as the scenario baseline.
-- Recovery progressively restores those three simulated values to the captured baseline.
+- On first injection, WW-04's current level, efficiency, health and outflow are captured as the scenario baseline.
+- Recovery progressively restores those four simulated values to the captured baseline.
 - When the baseline is reached, a recovery-completed event is recorded and the scenario returns to NORMAL.
 
 ## Boundaries
